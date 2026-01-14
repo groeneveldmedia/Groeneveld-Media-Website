@@ -9,7 +9,7 @@ const Footer: React.FC = () => {
           
           <div className="col-span-1 md:col-span-2">
             <span className="text-2xl font-bold text-white tracking-tight block mb-4">
-              GROENEVELD<span className="text-brand-500">.</span>
+              GROENEVELD MEDIA<span className="text-brand-500">.</span>
             </span>
             <p className="max-w-xs text-sm leading-relaxed mb-6">
               Wij helpen vakbedrijven groeien met rust én voorspelbaarheid — zonder hun privéleven op te offeren.

@@ -33,7 +33,7 @@ const Header: React.FC = () => {
           {/* Logo */}
           <div className="flex items-center cursor-pointer" onClick={() => scrollToSection('hero')}>
             <span className={`text-2xl font-bold tracking-tight ${isScrolled ? 'text-brand-900' : 'text-brand-950'}`}>
-              GROENEVELD<span className="text-brand-500">.</span>
+              GROENEVELD MEDIA<span className="text-brand-500">.</span>
             </span>
           </div>
 
